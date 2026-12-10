@@ -1,0 +1,6 @@
+{
+  "name": "MAX WORK",
+  "description": "International digital work and earning platform — WORK • EARN • GROW.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
